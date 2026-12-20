@@ -26,3 +26,8 @@ M Sohail Abbas Kalyar — Sargodha, Punjab, Pakistan
 
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
+- Medium: https://medium.com/@msohailabbaskalyar
+
+## Related repository
+
+- [Computer Science Teacher Repository](https://github.com/DevSohail26/computer-science-teacher-repository) — 120 school ICT/CS policies and plans for Classes 6-12, curriculum maps, lesson templates, programming pathway and 45 open-access student books (full folder structure inside the ZIP there; CSV indexes at its root)
